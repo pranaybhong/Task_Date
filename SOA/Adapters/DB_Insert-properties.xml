@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+   <entry key="YEAR.RECEIPT_DATE:db_column_size">20</entry>
+   <entry key="YEAR:db_column_1">RECEIPT_NUMBER</entry>
+   <entry key="YEAR:db_column_0">RECEIPT_DATE</entry>
+   <entry key="YEAR.RECEIPT_NUMBER:db_column_type">VARCHAR2</entry>
+   <entry key="YEAR.RECEIPT_NUMBER:db_column_size">20</entry>
+   <entry key="YEAR.RECEIPT_DATE:db_column_not_null">false</entry>
+   <entry key="YEAR:db_table_type">TABLE</entry>
+   <entry key="YEAR.RECEIPT_DATE:db_column_type">VARCHAR2</entry>
+   <entry key="root_descriptor_alias">YEAR</entry>
+   <entry key="YEAR.RECEIPT_NUMBER:db_column_not_null">false</entry>
+</properties>

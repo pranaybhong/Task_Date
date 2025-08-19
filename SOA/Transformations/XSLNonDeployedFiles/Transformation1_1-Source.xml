@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Root xmlns="http://TargetNamespace.com/File_Read">
+   <Element>
+      <Receipt_Date>12/08/2025</Receipt_Date>
+      <Receipt_Number>Receipt_Number2</Receipt_Number>
+   </Element>
+   <Element>
+      <Receipt_Date>09/01/2020</Receipt_Date>
+      <Receipt_Number>Receipt_Number4</Receipt_Number>
+   </Element>
+   <Element>
+      <Receipt_Date>29/05/1998</Receipt_Date>
+      <Receipt_Number>Receipt_Number6</Receipt_Number>
+   </Element>
+</Root>

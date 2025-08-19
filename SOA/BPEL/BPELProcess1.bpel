@@ -1,0 +1,57 @@
+<?xml version = "1.0" encoding = "UTF-8" ?>
+<!--
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+  Oracle JDeveloper BPEL Designer
+
+  Created: Fri Aug 01 12:33:14 IST 2025
+  Author:  DAFIT007
+  Type: BPEL 2.0 Process
+  Purpose: Empty BPEL Process
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+-->
+<process name="BPELProcess1"
+               targetNamespace="http://xmlns.oracle.com/TASK/Task_date/BPELProcess1"
+               xmlns="http://docs.oasis-open.org/wsbpel/2.0/process/executable"
+               xmlns:client="http://xmlns.oracle.com/TASK/Task_date/BPELProcess1"
+               xmlns:ora="http://schemas.oracle.com/xpath/extension"
+               xmlns:bpelx="http://schemas.oracle.com/bpel/extension"
+               xmlns:bpel="http://docs.oasis-open.org/wsbpel/2.0/process/executable"
+         xmlns:ns1="http://xmlns.oracle.com/pcbpel/adapter/file/TASK/Task_date/File_Read"
+         xmlns:ns2="http://xmlns.oracle.com/pcbpel/adapter/db/TASK/Task_date/DB_Insert"
+         xmlns:ui="http://xmlns.oracle.com/soa/designer"
+         xmlns:ns3="http://xmlns.oracle.com/pcbpel/adapter/file/TASK/Task_date/Read_File">
+
+  <!--
+    ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+     ORCHESTRATION LOGIC
+     Set of activities coordinating the flow of messages across the
+     services integrated within this business process
+    ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+  -->
+  <import namespace="http://xmlns.oracle.com/pcbpel/adapter/file/TASK/Task_date/File_Read"
+          location="../WSDLs/File_Read.wsdl" importType="http://schemas.xmlsoap.org/wsdl/" ui:processWSDL="true"/>
+  <partnerLinks>
+    <partnerLink name="File_Read" partnerLinkType="ns1:Read_plt" myRole="Read_role"/>
+    <partnerLink name="DB_Insert" partnerLinkType="ns2:DB_Insert_plt" partnerRole="DB_Insert_role"/>
+    <partnerLink name="Read_File" partnerLinkType="ns3:Read_plt" myRole="Read_role"/>
+  </partnerLinks>
+  <variables>
+    <variable name="Receive_File_Read_Read_InputVariable" messageType="ns1:Read_msg"/>
+    <variable name="Invoke_DB_Insert_insert_InputVariable" messageType="ns2:YearCollection_msg"/>
+  </variables>
+  <sequence name="main">
+    <receive name="Receive_File_Read" createInstance="yes" partnerLink="File_Read" portType="ns1:Read_ptt"
+             operation="Read" variable="Receive_File_Read_Read_InputVariable"/>
+    <assign name="Transformation1">
+      <bpelx:annotation>
+        <bpelx:pattern patternName="bpelx:transformation"></bpelx:pattern>
+      </bpelx:annotation>
+      <copy>
+        <from>ora:doXSLTransformForDoc("../Transformations/Transformation1_1.xsl", $Receive_File_Read_Read_InputVariable.body)</from>
+        <to variable="Invoke_DB_Insert_insert_InputVariable" part="YearCollection"/>
+      </copy>
+    </assign>
+    <invoke name="Invoke_DB_Insert" partnerLink="DB_Insert" portType="ns2:DB_Insert_ptt"
+            operation="insert" inputVariable="Invoke_DB_Insert_insert_InputVariable" bpelx:invokeAsDetail="no"/>
+  </sequence>
+</process>

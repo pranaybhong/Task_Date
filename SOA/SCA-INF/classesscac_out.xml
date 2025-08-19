@@ -1,0 +1,73 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Faults>
+   <Fault>
+      <severity>error</severity>
+      <loc/>
+      <line/>
+      <col/>
+      <file>file:/C:/JDeveloper/mywork/TASK/Task_date/SOA/WSDLs/DB_Insert.wsdl</file>
+      <name>/C:/JDeveloper/mywork/TASK/Task_date/SOA/WSDLs/DB_Insert.wsdl</name>
+      <fix/>
+      <msg>Error in getting XML input stream: file:/C:/JDeveloper/mywork/TASK/Task_date/SOA/Schemas/nxsd_schema1.xsd: C:\JDeveloper\mywork\TASK\Task_date\SOA\Schemas\nxsd_schema1.xsd (The system cannot find the file specified)</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc/>
+      <line/>
+      <col/>
+      <file>file:/C:/JDeveloper/mywork/TASK/Task_date/SOA/WSDLs/DB_Insert.wsdl</file>
+      <name>/C:/JDeveloper/mywork/TASK/Task_date/SOA/WSDLs/DB_Insert.wsdl</name>
+      <fix/>
+      <msg>Message part "YearCollection" is undefined [element = {http://xmlns.oracle.com/pcbpel/adapter/db/top/DB_Insert}YearCollection</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc/>
+      <line/>
+      <col/>
+      <file>file:/C:/JDeveloper/mywork/TASK/Task_date/SOA/WSDLs/Read_File.wsdl</file>
+      <name>/C:/JDeveloper/mywork/TASK/Task_date/SOA/WSDLs/Read_File.wsdl</name>
+      <fix/>
+      <msg>Message part "body" is undefined [element = {http://xmlns.oracle.com/pcbpel/adapter/db/top/DB_Insert}YearCollection</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc/>
+      <line/>
+      <col/>
+      <file>file:/C:/JDeveloper/mywork/TASK/Task_date/SOA/WSDLs/File_Read.wsdl</file>
+      <name>/C:/JDeveloper/mywork/TASK/Task_date/SOA/WSDLs/File_Read.wsdl</name>
+      <fix/>
+      <msg>Message part "body" is undefined [element = {http://TargetNamespace.com/File_Read}Root</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/ns:composite/ns:component[@name='BPELProcess1/File_Read']</loc>
+      <line/>
+      <col/>
+      <file>C:\JDeveloper\mywork\TASK\Task_date\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\TASK\Task_date\SOA\composite.xml</name>
+      <fix/>
+      <msg>The service "File_Read" exposed by component "BPELProcess1" is not wired to/used by any other component.</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']</loc>
+      <line>22</line>
+      <col/>
+      <file>BPEL/BPELProcess1.bpel</file>
+      <name>BPEL/BPELProcess1.bpel</name>
+      <fix>Please check import location or element QNames.</fix>
+      <msg>Error loading schema from file:/C:/JDeveloper/mywork/TASK/Task_date/SOA/WSDLs/File_Read.wsdl [Cause=Error in getting XML input stream: file:/C:/JDeveloper/mywork/TASK/Task_date/SOA/Schemas/nxsd_schema1.xsd: C:\JDeveloper\mywork\TASK\Task_date\SOA\Schemas\nxsd_schema1.xsd (The system cannot find the file specified)]</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='main']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='assign'][@name='Transformation1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='copy']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='from']</loc>
+      <line>50</line>
+      <col/>
+      <file>BPEL/BPELProcess1.bpel</file>
+      <name>BPEL/BPELProcess1.bpel</name>
+      <fix/>
+      <msg>Variable "Receive_File_Read_Read_InputVariable" does not have a part named "body" - check expression segment "$Receive_File_Read_Read_InputVariable.body"</msg>
+   </Fault>
+</Faults>

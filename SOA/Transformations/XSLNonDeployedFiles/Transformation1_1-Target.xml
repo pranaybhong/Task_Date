@@ -1,0 +1,15 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<tns:YearCollection xmlns:jca="http://xmlns.oracle.com/pcbpel/wsdl/jca/" xmlns:ns2="http://xmlns.oracle.com/pcbpel/adapter/db/TASK/Task_date/DB_Insert" xmlns:ns1="http://xmlns.oracle.com/pcbpel/adapter/file/TASK/Task_date/File_Read" xmlns:pc="http://xmlns.oracle.com/pcbpel/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:plt="http://schemas.xmlsoap.org/ws/2003/05/partner-link/" xmlns:tns="http://xmlns.oracle.com/pcbpel/adapter/db/top/DB_Insert">
+   <tns:Year>
+      <tns:receiptDate>2025/12/08</tns:receiptDate>
+      <tns:receiptNumber/>
+   </tns:Year>
+   <tns:Year>
+      <tns:receiptDate>2020/09/01</tns:receiptDate>
+      <tns:receiptNumber/>
+   </tns:Year>
+   <tns:Year>
+      <tns:receiptDate>1998/29/05</tns:receiptDate>
+      <tns:receiptNumber/>
+   </tns:Year>
+</tns:YearCollection>
